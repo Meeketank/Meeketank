@@ -16,6 +16,20 @@
 
 </div>
 
+## 🧰 What I'm building: MeeGroup
+
+One account, two free products, built to work together.
+
+| | Product | What it does | Try it |
+|---|---|---|---|
+| 📊 | **MeeBI** | Spreadsheets, data models, pivots and dashboards in one private, offline app. Opens Excel, CSV and Power BI files. Ask your data in plain English. | [meebi.meeket.in](https://meebi.meeket.in) |
+| 📝 | **MeeForms** | Forms people enjoy filling. Answers stay in your own Google Drive, open in MeeBI with one tap, or run as a timed quiz with a leaderboard. | [meeforms.meeket.in](https://meeforms.meeket.in) |
+| 🌐 | **MeeSite** | My portfolio: websites that rank, dashboards that decide. | [meeket.in](https://meeket.in) |
+
+**How they fit together:** build a form in MeeForms, collect answers into your Drive, open them in MeeBI and get a dashboard. No exporting, no copy and paste.
+
+Source: [MeeBI](https://github.com/Meeketank/MeeBI) · [MeeForms](https://github.com/meeketank/meeforms)
+
 ## 🚀 About Me
 
 <div align="left" style="background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05)); backdrop-filter: blur(10px); border-radius: 20px; padding: 25px; border: 1px solid rgba(255,255,255,0.1); margin: 20px 0;">
